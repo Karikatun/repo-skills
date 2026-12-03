@@ -3,6 +3,7 @@
 | Навык | Для чего использовали в R.E.P.O. |
 | --- | --- |
 | [unity-navmesh](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/unity/unity-navmesh/SKILL.md) | Достижимость целей, частичные маршруты, сверка `NavMeshAgent` и физического движения врага |
+| [unity-physics](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/unity/unity-physics/SKILL.md) | Rigidbody, коллайдеры, слои, триггеры и столкновения. Проверяйте хват, контакты и габариты фактического prefab в версии Unity целевой игры. |
 | [unity-performance](unity-performance/SKILL.md) | Профилирование нагрузки и поиск пиков при проверке физических поз, опор и узких проходов |
 | [unity-testing](unity-testing/SKILL.md) | Тесты логики, компонентов и физики в Edit Mode и Play Mode |
 
