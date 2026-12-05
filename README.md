@@ -19,7 +19,7 @@
 | --- | --- |
 | [game-designer](https://github.com/setcodes/gamedev-skills/tree/main/skills/game-designer) | Согласование механик, прогрессии, комнат и сценариев игрового теста до производства |
 | [procedural-gen](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/disciplines/procedural-gen/SKILL.md) | Генерация комнат, раскладки и лута. Проверяйте воспроизводимость на одинаковых сидах, достижимость маршрутов и фактические габариты проходов. |
-| `contour4-photon-coop` | Локальный навык «Контура-4» для проверки состояния хоста и гостя на стенде Photon PUN. Применяйте в рабочем дереве карты. |
+| `contour4-photon-coop` | Локальный навык «Контура-4» для диагностики синхронизации порталов и других механик карты. Дополняет общий навык парных тестов. |
 
 ## Наборы проектов
 
@@ -76,6 +76,7 @@
 | [repo-mod-toolchain](basic/repo-mod-toolchain/SKILL.md) | Проверка окружения, инструментов и локальных API |
 | [repo-mod-workflow](basic/repo-mod-workflow/SKILL.md) | Планирование, состояние, передача и закрытие изменения |
 | [repo-mod-test-isolation](basic/repo-mod-test-isolation/SKILL.md) | Изолированный игровой запуск и защита сохранений |
+| [repo-mod-coop-testing](basic/repo-mod-coop-testing/SKILL.md) | Парные кооп-тесты без окон. Хост и гость в одной комнате Photon, проверка действий на обеих сторонах |
 | [repo-mod-debugging](basic/repo-mod-debugging/SKILL.md) | Диагностика по логам, воспроизведение и проверка исправлений |
 | [repo-mod-packaging](basic/repo-mod-packaging/SKILL.md) | Воспроизводимая сборка и проверка Thunderstore ZIP |
 
